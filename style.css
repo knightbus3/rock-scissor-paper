@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(223, 177, 177);
+    color: black;
+    text-align: center;
+    justify-content: space-between;
+}
+
+h1{
+    color: rgb(105, 14, 14);
+}
+
+p{
+    font-size: 20px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pon {
+    margin-bottom: 20px;
+}
+
+

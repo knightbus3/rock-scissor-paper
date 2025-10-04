@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>じゃんけん</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1 class="title">じゃんけん</h1>
+    <div class="content">
+        <p id="message">あとだし<br>じゃんけん</p>
+        <div class="pon">
+            <input type="button" value="ポン" onclick="message_return()">
+        </div>
+        <div class="hand">
+            <input type="button" value="グー" onclick="rock_hand()">
+            <input type="button" value="チョキ" onclick="scissor_hand()">
+            <input type="button" value="パー" onclick="paper_hand()">
+        </div>
+        <p id="hands">あなたの手</p>
+        <div>
+            <input type="button" value="もう一度" onclick="reset()">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
